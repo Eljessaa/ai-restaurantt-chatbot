@@ -1,0 +1,15 @@
+Restaurant Name: Prishtina Bites
+
+Menu:
+- Burger - 5€
+- Pizza - 7€
+- Pasta - 6€
+
+Opening Hours:
+09:00 - 23:00
+
+Since:
+2015
+
+Location:
+Prishtina Center
